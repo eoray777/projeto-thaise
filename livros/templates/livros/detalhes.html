@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Detalhes do Livro</title>
+     {% load static %}
+    <link rel="stylesheet" href="{% static 'livros/style.css' %}">
+</head>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">🏠 Home</a>
+        <a href="{% url 'cadastrar' %}">➕ Cadastrar</a>
+        <a href="{% url 'consultar' %}">🔍 Consultar</a>
+        <a href="{% url 'listar' %}">📋 Listar</a>
+        <a href="{% url 'sobre' %}">ℹ️ Sobre</a>
+        <a href="{% url 'contato' %}">📞 Contato</a>
+    </nav>
+<center>
+<h1>📖 Detalhes do Livro</h1>
+
+<p><strong>Título:</strong> {{ livro.titulo }}</p>
+
+<p><strong>Autor:</strong> {{ livro.autor }}</p>
+
+<p><strong>Editora:</strong> {{ livro.editora }}</p>
+
+<p><strong>Ano:</strong> {{ livro.ano }}</p>
+
+<p><strong>Número de páginas:</strong> {{ livro.paginas }}</p>
+
+<p><strong>Categoria:</strong> {{ livro.categoria }}</p>
+
+<p><strong>ISBN:</strong> {{ livro.isbn }}</p>
+
+<p><strong>Idioma:</strong> {{ livro.idioma }}</p>
+
+<p><strong>Descrição:</strong></p>
+<p>{{ livro.descricao }}</p>
+
+<p><strong>Cadastrado por:</strong> {{ livro.cadastrado_por }}</p>
+</center>
+
+
+</body>
+</html>

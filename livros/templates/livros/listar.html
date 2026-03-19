@@ -1,0 +1,29 @@
+{# listar.html - mostra todos os livros #}
+{% extends 'livros/base.html' %}
+{% block conteudo %}
+<h2>📋 Todos os Livros</h2>
+<table>
+  <tr>
+    <th>Título</th><th>Autor</th>
+    <th>Ano</th><th>Ações</th>
+  </tr>
+  {% for livro in livros %}
+  <tr>
+    <td>{{ livro.titulo }}</td>
+    <td>{{ livro.autor }}</td>
+    <td>{{ livro.ano }}</td>
+    <td>
+      <a href="{% url 'detalhes' livro.id %}">
+        👁️ Ver
+      </a>
+      <a href="{% url 'deletar' livro.id %}"
+         onclick="return confirm('Deletar?')">
+        🗑️ Excluir
+      </a>
+    </td>
+  </tr>
+  {% empty %}
+  <tr><td colspan="4">Nenhum livro.</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

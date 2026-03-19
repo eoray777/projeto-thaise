@@ -1,0 +1,43 @@
+{% extends 'livros/base.html' %}
+{% block conteudo %}
+<h2>Cadastrar Livro</h2>
+<form method="POST" onsubmit="return validar()">
+  {% csrf_token %}
+  <input type="text" id="titulo" name="titulo" placeholder="Título *">
+  <input type="text" name="autor" placeholder="Autor *">
+  <input type="text" name="editora" placeholder="Editora *">
+  <input type="number" name="ano" placeholder="Ano (ex: 2023) *">
+  <input type="number" name="paginas" placeholder="Número de páginas *">
+  <input type="text" name="categoria" placeholder="Categoria *">
+  <input type="text" name="isbn" placeholder="ISBN *">
+  <input type="text" name="idioma" placeholder="Idioma *">
+  <textarea name="descricao" placeholder="Descrição do livro *"></textarea>
+  <input type="text" name="cadastrado_por" placeholder="Seu nome *">
+  <button type="submit">💾 Cadastrar</button>
+</form>
+{% endblock %}
+<script>
+function validar() {
+  let titulo = document.
+      getElementById("titulo").value;
+  if (titulo == "") {
+    alert("Título é obrigatório!");
+    return false;
+  }
+
+  let ano = document.
+      getElementById("ano").value;
+  if (isNaN(ano) || ano < 1000) {
+    alert("Ano inválido!");
+    return false;
+  }
+
+  let pag = document.
+      getElementById("paginas").value;
+  if (pag <= 0) {
+    alert("Páginas deve ser > 0!");
+    return false;
+  }
+  return true;
+}
+</script>

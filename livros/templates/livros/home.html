@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Biblioteca</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'livros/style.css' %}">
+</head>
+<body>
+<center><h1>Biblioteca de Livros</h1></center>
+
+
+<nav>
+    <ul>
+        <li><a href="{% url 'home' %}">Home</a></li>
+        <li><a href="{% url 'cadastrar' %}">Cadastrar Livro</a></li>
+        <li><a href="{% url 'listar' %}">Listar Livros</a></li>
+        <li><a href="{% url 'consultar' %}">Consultar Livro</a></li>
+        <li><a href="{% url 'sobre' %}">Sobre</a></li>
+        <li><a href="{% url 'contato' %}">Contato</a></li>
+    </ul>
+</nav>
+
+<hr>
+
+<h2>Bem-vindo ao sistema de cadastro de livros</h2>
+
+<p>
+Este site permite cadastrar, consultar e visualizar livros armazenados no sistema.
+</p>
+<center>
+<h3>Funcionalidades</h3>
+
+<ul>
+    <li>Cadastrar novos livros</li>
+    <li>Listar todos os livros cadastrados</li>
+    <li>Consultar livros pelo título</li>
+    <li>Visualizar detalhes de cada livro</li>
+    <li>Excluir livros</li>
+</ul>
+</center>
+</body>
+</html>

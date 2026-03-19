@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sobre</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'livros/style.css' %}">
+</head>
+<body>
+<nav>
+        <a href="{% url 'home' %}">🏠 Home</a>
+        <a href="{% url 'cadastrar' %}">➕ Cadastrar</a>
+        <a href="{% url 'consultar' %}">🔍 Consultar</a>
+        <a href="{% url 'listar' %}">📋 Listar</a>
+        <a href="{% url 'sobre' %}">ℹ️ Sobre</a>
+        <a href="{% url 'contato' %}">📞 Contato</a>
+    </nav>
+    <center>
+<h1>Sobre o Projeto</h1>
+
+<p>
+Este site foi desenvolvido para realizar o cadastro e gerenciamento de livros.
+</p>
+
+<p>
+Através do sistema é possível:
+</p>
+
+<ul>
+    <li>Cadastrar novos livros</li>
+    <li>Consultar livros pelo título</li>
+    <li>Visualizar detalhes dos livros</li>
+    <li>Excluir livros cadastrados</li>
+</ul>
+
+<p>
+O projeto foi desenvolvido utilizando o framework Django em Python.
+</p>
+</center>
+</body>
+</html>
